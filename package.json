@@ -45,7 +45,7 @@
     "@types/jasmine": "^6.0.0",
     "@types/node": "^25.9.1",
     "angular-cli-ghpages": "^3.0.0",
-    "cp-cli": "^1.1.2",
+    "cp-cli": "^2.0.0",
     "jasmine-core": "^6.2.0",
     "jasmine-spec-reporter": "^7.0.0",
     "karma": "^6.4.4",
